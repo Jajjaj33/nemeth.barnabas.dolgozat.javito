@@ -4,6 +4,32 @@
     padding: 0;
 }
 
-.img{
-    max-width: ;
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+body{
+    text-align: center;
+}
+
+nav{
+    flex-direction: column;
+    text-decoration: none;
+}
+
+.card{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+    gap: 10px;
+        
+}
+
+
+@media screen and (max-width: 600px) {
+    .szoveg{
+        grid-template-columns: 1fr;
+    }
+    
 }
